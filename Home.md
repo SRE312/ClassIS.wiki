@@ -11,6 +11,6 @@
 > 班级通知、作业管理、班费管理、教材订购、随堂讲义、文件管理、在线交流
 # 二、界面
 ## 1. 系统框图以及功能结构图
-![](https://github.com/SRE312/ClassIS/blob/master/wiki/images/0.png)
+![](https://www.sre312.com/images/0.png)
 
 
