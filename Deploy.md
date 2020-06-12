@@ -14,6 +14,6 @@
 > 安装依赖到的包 pip install -r requirements  
 > 参考 operations/env 配置系统环境  
 > 通过uwsgi或直接通过manage.py启动程序  
-四、配置Nginx并运行
+## 四、配置Nginx并运行
 
 
